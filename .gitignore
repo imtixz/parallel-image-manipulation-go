@@ -1,0 +1,16 @@
+.DS_Store
+
+# data: fetched with data/fetch.py
+data/DIV2K/
+data/nasa/dataset/
+data/nasa/samples/
+
+# results and generated files
+bench/runs/
+eda/out/
+eda/figures/
+
+# presentation material
+slides/
+demo/
+*.pdf
