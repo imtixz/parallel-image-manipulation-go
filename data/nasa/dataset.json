@@ -1,0 +1,839 @@
+[
+ {
+  "id": "potm2611a",
+  "telescope": "Webb",
+  "title": "Heavyweight stars at the heart of the Carina Nebula",
+  "width": 34188,
+  "height": 11215,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2611a.jpg",
+  "page": "https://esawebb.org/images/potm2611a/"
+ },
+ {
+  "id": "heic0601a",
+  "telescope": "Hubble",
+  "title": "Hubble's sharpest view of the Orion Nebula",
+  "width": 18000,
+  "height": 18000,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0601a.jpg",
+  "page": "https://esahubble.org/images/heic0601a/"
+ },
+ {
+  "id": "heic2007a",
+  "telescope": "Hubble",
+  "title": "Tapestry of Blazing Starbirth",
+  "width": 17043,
+  "height": 11710,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic2007a.jpg",
+  "page": "https://esahubble.org/images/heic2007a/"
+ },
+ {
+  "id": "potm2504a",
+  "telescope": "Webb",
+  "title": "A visual feast of galaxies",
+  "width": 12882,
+  "height": 12882,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2504a.jpg",
+  "page": "https://esawebb.org/images/potm2504a/"
+ },
+ {
+  "id": "weic2330a",
+  "telescope": "Webb",
+  "title": "Cas A (NIRCam image)",
+  "width": 11694,
+  "height": 13392,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2330a.jpg",
+  "page": "https://esawebb.org/images/weic2330a/"
+ },
+ {
+  "id": "weic2612a",
+  "telescope": "Webb",
+  "title": "The Cigar Galaxy: M82 (Webb and Hubble image)",
+  "width": 18187,
+  "height": 12260,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2612a.jpg",
+  "page": "https://esawebb.org/images/weic2612a/"
+ },
+ {
+  "id": "weic2513a",
+  "telescope": "Webb",
+  "title": "Cat\u2019s Paw Nebula (NIRCam)",
+  "width": 11055,
+  "height": 12138,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2513a.jpg",
+  "page": "https://esawebb.org/images/weic2513a/"
+ },
+ {
+  "id": "weic2620a",
+  "telescope": "Webb",
+  "title": "NGC 7129 (NIRCam image)",
+  "width": 11958,
+  "height": 11156,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2620a.jpg",
+  "page": "https://esawebb.org/images/weic2620a/"
+ },
+ {
+  "id": "weic2216b",
+  "telescope": "Webb",
+  "title": "Webb Takes a Stunning, Star-Filled Portrait of the Pillars of Creation (Full View)",
+  "width": 8423,
+  "height": 14589,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2216b.jpg",
+  "page": "https://esawebb.org/images/weic2216b/"
+ },
+ {
+  "id": "weic2415a",
+  "telescope": "Webb",
+  "title": "Serpens Nebula (NIRCam image)",
+  "width": 12682,
+  "height": 8036,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2415a.jpg",
+  "page": "https://esawebb.org/images/weic2415a/"
+ },
+ {
+  "id": "potm2605a",
+  "telescope": "Webb",
+  "title": "Webb unveils young stars across every stage of formation",
+  "width": 12846,
+  "height": 7556,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2605a.jpg",
+  "page": "https://esawebb.org/images/potm2605a/"
+ },
+ {
+  "id": "weic2326a",
+  "telescope": "Webb",
+  "title": "The Crab Nebula",
+  "width": 10509,
+  "height": 9151,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2326a.jpg",
+  "page": "https://esawebb.org/images/weic2326a/"
+ },
+ {
+  "id": "potm2607a",
+  "telescope": "Webb",
+  "title": "Webb opens a Treasure Chest filled with stars",
+  "width": 8200,
+  "height": 11220,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2607a.jpg",
+  "page": "https://esawebb.org/images/potm2607a/"
+ },
+ {
+  "id": "heic0506a",
+  "telescope": "Hubble",
+  "title": "Out of this whirl: The Whirlpool Galaxy (M51) and companion galaxy",
+  "width": 11477,
+  "height": 7965,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0506a.jpg",
+  "page": "https://esahubble.org/images/heic0506a/"
+ },
+ {
+  "id": "weic2518a",
+  "telescope": "Webb",
+  "title": "Pismis 24 (NIRCam image)",
+  "width": 8088,
+  "height": 11164,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2518a.jpg",
+  "page": "https://esawebb.org/images/weic2518a/"
+ },
+ {
+  "id": "weic2601a",
+  "telescope": "Webb",
+  "title": "Helix Nebula (NIRCam image)",
+  "width": 11124,
+  "height": 8064,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2601a.jpg",
+  "page": "https://esawebb.org/images/weic2601a/"
+ },
+ {
+  "id": "weic2428a",
+  "telescope": "Webb",
+  "title": "Spiderweb Protocluster (NIRCam)",
+  "width": 11699,
+  "height": 7326,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2428a.jpg",
+  "page": "https://esawebb.org/images/weic2428a/"
+ },
+ {
+  "id": "potm2409a",
+  "telescope": "Webb",
+  "title": "The exotic stellar population of Westerlund 1",
+  "width": 11179,
+  "height": 7299,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2409a.jpg",
+  "page": "https://esawebb.org/images/potm2409a/"
+ },
+ {
+  "id": "heic1520a",
+  "telescope": "Hubble",
+  "title": "Revisiting the Veil Nebula",
+  "width": 10681,
+  "height": 7121,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1520a.jpg",
+  "page": "https://esahubble.org/images/heic1520a/"
+ },
+ {
+  "id": "opo0328a",
+  "telescope": "Hubble",
+  "title": "Hubble mosaic of the majestic Sombrero Galaxy",
+  "width": 11472,
+  "height": 6429,
+  "url": "https://cdn.esahubble.org/archives/images/large/opo0328a.jpg",
+  "page": "https://esahubble.org/images/opo0328a/"
+ },
+ {
+  "id": "potm2407a",
+  "telescope": "Webb",
+  "title": "The hidden intricacies of Messier 106",
+  "width": 7605,
+  "height": 9634,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2407a.jpg",
+  "page": "https://esawebb.org/images/potm2407a/"
+ },
+ {
+  "id": "potm2610a",
+  "telescope": "Webb",
+  "title": "Stars brewing in a nebulous cauldron",
+  "width": 9694,
+  "height": 6463,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2610a.jpg",
+  "page": "https://esawebb.org/images/potm2610a/"
+ },
+ {
+  "id": "heic1509a",
+  "telescope": "Hubble",
+  "title": "Westerlund 2 \u2014 Hubble\u2019s 25th anniversary image",
+  "width": 8919,
+  "height": 6683,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1509a.jpg",
+  "page": "https://esahubble.org/images/heic1509a/"
+ },
+ {
+  "id": "heic1608a",
+  "telescope": "Hubble",
+  "title": "The Bubble Nebula",
+  "width": 7857,
+  "height": 7462,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1608a.jpg",
+  "page": "https://esahubble.org/images/heic1608a/"
+ },
+ {
+  "id": "weic2520a",
+  "telescope": "Webb",
+  "title": "Sagittarius B2 (NIRCam image)",
+  "width": 11256,
+  "height": 4877,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2520a.jpg",
+  "page": "https://esawebb.org/images/weic2520a/"
+ },
+ {
+  "id": "potm2506a",
+  "telescope": "Webb",
+  "title": "A starburst shines in infrared",
+  "width": 11229,
+  "height": 4744,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2506a.jpg",
+  "page": "https://esawebb.org/images/potm2506a/"
+ },
+ {
+  "id": "heic1302a",
+  "telescope": "Hubble",
+  "title": "Hubble view of Messier 106",
+  "width": 7910,
+  "height": 6178,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1302a.jpg",
+  "page": "https://esahubble.org/images/heic1302a/"
+ },
+ {
+  "id": "weic2425a",
+  "telescope": "Webb",
+  "title": "NGC 602 (NIRCam and MIRI image)",
+  "width": 8588,
+  "height": 5617,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2425a.jpg",
+  "page": "https://esawebb.org/images/weic2425a/"
+ },
+ {
+  "id": "heic1501a",
+  "telescope": "Hubble",
+  "title": "New view of the Pillars of Creation \u2014 visible",
+  "width": 6780,
+  "height": 7071,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1501a.jpg",
+  "page": "https://esahubble.org/images/heic1501a/"
+ },
+ {
+  "id": "potm2505a",
+  "telescope": "Webb",
+  "title": "A glimpse of the distant past",
+  "width": 6920,
+  "height": 6615,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2505a.jpg",
+  "page": "https://esawebb.org/images/potm2505a/"
+ },
+ {
+  "id": "weic2423a",
+  "telescope": "Webb",
+  "title": "Arp 107 composite image (NIRCam + MIRI)",
+  "width": 10427,
+  "height": 4161,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2423a.jpg",
+  "page": "https://esawebb.org/images/weic2423a/"
+ },
+ {
+  "id": "heic0406a",
+  "telescope": "Hubble",
+  "title": "Hubble sees galaxies galore",
+  "width": 6200,
+  "height": 6200,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0406a.jpg",
+  "page": "https://esahubble.org/images/heic0406a/"
+ },
+ {
+  "id": "potm2606a",
+  "telescope": "Webb",
+  "title": "A cosmic construction project",
+  "width": 8792,
+  "height": 4346,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2606a.jpg",
+  "page": "https://esawebb.org/images/potm2606a/"
+ },
+ {
+  "id": "weic2413a",
+  "telescope": "Webb",
+  "title": "ZS7 environment (NIRcam image)",
+  "width": 6001,
+  "height": 6001,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2413a.jpg",
+  "page": "https://esawebb.org/images/weic2413a/"
+ },
+ {
+  "id": "heic0506b",
+  "telescope": "Hubble",
+  "title": "The Eagle has risen: stellar spire in the Eagle Nebula",
+  "width": 3857,
+  "height": 7804,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0506b.jpg",
+  "page": "https://esahubble.org/images/heic0506b/"
+ },
+ {
+  "id": "potm2511a",
+  "telescope": "Webb",
+  "title": "A dance of dwarf galaxies",
+  "width": 8791,
+  "height": 3336,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2511a.jpg",
+  "page": "https://esawebb.org/images/potm2511a/"
+ },
+ {
+  "id": "heic1808a",
+  "telescope": "Hubble",
+  "title": "Hubble's 28th birthday picture: The Lagoon Nebula",
+  "width": 4782,
+  "height": 6028,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1808a.jpg",
+  "page": "https://esahubble.org/images/heic1808a/"
+ },
+ {
+  "id": "weic2420a",
+  "telescope": "Webb",
+  "title": "Interacting galaxies Arp 142 (NIRCam and MIRI image)",
+  "width": 4280,
+  "height": 5977,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2420a.jpg",
+  "page": "https://esawebb.org/images/weic2420a/"
+ },
+ {
+  "id": "opo0501a",
+  "telescope": "Hubble",
+  "title": "A poster-size image of the beautiful barred spiral galaxy NGC 1300",
+  "width": 6637,
+  "height": 3787,
+  "url": "https://cdn.esahubble.org/archives/images/large/opo0501a.jpg",
+  "page": "https://esahubble.org/images/opo0501a/"
+ },
+ {
+  "id": "potm2510a",
+  "telescope": "Webb",
+  "title": "The Red Spider Nebula, caught by Webb",
+  "width": 4745,
+  "height": 4756,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2510a.jpg",
+  "page": "https://esawebb.org/images/potm2510a/"
+ },
+ {
+  "id": "potm2410a",
+  "telescope": "Webb",
+  "title": "Catching the edge of the Phantom Galaxy",
+  "width": 8575,
+  "height": 2629,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2410a.jpg",
+  "page": "https://esawebb.org/images/potm2410a/"
+ },
+ {
+  "id": "weic2429a",
+  "telescope": "Webb",
+  "title": "Galaxy cluster MACS J1423 (NIRCam image)",
+  "width": 4657,
+  "height": 4624,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2429a.jpg",
+  "page": "https://esawebb.org/images/weic2429a/"
+ },
+ {
+  "id": "weic2506a",
+  "telescope": "Webb",
+  "title": "Herbig-Haro 49/50 (NIRCam and MIRI Image)",
+  "width": 4152,
+  "height": 5044,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2506a.jpg",
+  "page": "https://esawebb.org/images/weic2506a/"
+ },
+ {
+  "id": "potm2311a",
+  "telescope": "Webb",
+  "title": "A prominent protostar in Perseus",
+  "width": 4632,
+  "height": 4488,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2311a.jpg",
+  "page": "https://esawebb.org/images/potm2311a/"
+ },
+ {
+  "id": "weic2514a",
+  "telescope": "Webb",
+  "title": "NGC 6072 (NIRCam image)",
+  "width": 4320,
+  "height": 4602,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2514a.jpg",
+  "page": "https://esawebb.org/images/weic2514a/"
+ },
+ {
+  "id": "weic2503a",
+  "telescope": "Webb",
+  "title": "Actively forming star system Lynds 483 (NIRCam image)",
+  "width": 4328,
+  "height": 4581,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2503a.jpg",
+  "page": "https://esawebb.org/images/weic2503a/"
+ },
+ {
+  "id": "weic2331a",
+  "telescope": "Webb",
+  "title": "Star Cluster IC 348 (NIRCam image)",
+  "width": 3788,
+  "height": 5077,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2331a.jpg",
+  "page": "https://esawebb.org/images/weic2331a/"
+ },
+ {
+  "id": "potm2402a",
+  "telescope": "Webb",
+  "title": "A galactic treasury",
+  "width": 4334,
+  "height": 4377,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2402a.jpg",
+  "page": "https://esawebb.org/images/potm2402a/"
+ },
+ {
+  "id": "weic2426a",
+  "telescope": "Webb",
+  "title": "Galaxies IC 2163 and NGC 2207 (Webb and Hubble image)",
+  "width": 6353,
+  "height": 2983,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2426a.jpg",
+  "page": "https://esawebb.org/images/weic2426a/"
+ },
+ {
+  "id": "potm2608a",
+  "telescope": "Webb",
+  "title": "Striking star clusters and irregular clumps",
+  "width": 4298,
+  "height": 4335,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2608a.jpg",
+  "page": "https://esawebb.org/images/potm2608a/"
+ },
+ {
+  "id": "weic2327a",
+  "telescope": "Webb",
+  "title": "Galaxy cluster MACS0416 (Hubble and Webb composite image)",
+  "width": 4457,
+  "height": 4133,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2327a.jpg",
+  "page": "https://esawebb.org/images/weic2327a/"
+ },
+ {
+  "id": "potm2411a",
+  "telescope": "Webb",
+  "title": "Tracing spiral arms in infrared",
+  "width": 4380,
+  "height": 4168,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2411a.jpg",
+  "page": "https://esawebb.org/images/potm2411a/"
+ },
+ {
+  "id": "potw1345a",
+  "telescope": "Hubble",
+  "title": "Antennae Galaxies reloaded",
+  "width": 4240,
+  "height": 4211,
+  "url": "https://cdn.esahubble.org/archives/images/large/potw1345a.jpg",
+  "page": "https://esahubble.org/images/potw1345a/"
+ },
+ {
+  "id": "potw1811a",
+  "telescope": "Hubble",
+  "title": "Spirals and supernovae",
+  "width": 3928,
+  "height": 4538,
+  "url": "https://cdn.esahubble.org/archives/images/large/potw1811a.jpg",
+  "page": "https://esahubble.org/images/potw1811a/"
+ },
+ {
+  "id": "potm2602a",
+  "telescope": "Webb",
+  "title": "The stellar lifecycle in a nearby spiral",
+  "width": 4204,
+  "height": 4202,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2602a.jpg",
+  "page": "https://esawebb.org/images/potm2602a/"
+ },
+ {
+  "id": "potm2412a",
+  "telescope": "Webb",
+  "title": "Close look at a local galaxy",
+  "width": 3995,
+  "height": 4387,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2412a.jpg",
+  "page": "https://esawebb.org/images/potm2412a/"
+ },
+ {
+  "id": "potm2609a",
+  "telescope": "Webb",
+  "title": "Galaxies in a cosmic house of mirrors",
+  "width": 4256,
+  "height": 4117,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2609a.jpg",
+  "page": "https://esawebb.org/images/potm2609a/"
+ },
+ {
+  "id": "potm2502a",
+  "telescope": "Webb",
+  "title": "Webb visits a star-forming spiral",
+  "width": 4328,
+  "height": 4036,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2502a.jpg",
+  "page": "https://esawebb.org/images/potm2502a/"
+ },
+ {
+  "id": "weic2411a",
+  "telescope": "Webb",
+  "title": "Horsehead Nebula (NIRCam image)",
+  "width": 4159,
+  "height": 4187,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2411a.jpg",
+  "page": "https://esawebb.org/images/weic2411a/"
+ },
+ {
+  "id": "potm2512a",
+  "telescope": "Webb",
+  "title": "Dwarf stars in a glittering sky",
+  "width": 4125,
+  "height": 4175,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2512a.jpg",
+  "page": "https://esawebb.org/images/potm2512a/"
+ },
+ {
+  "id": "heic0817a",
+  "telescope": "Hubble",
+  "title": "Magnetic monster NGC 1275",
+  "width": 4633,
+  "height": 3590,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0817a.jpg",
+  "page": "https://esahubble.org/images/heic0817a/"
+ },
+ {
+  "id": "heic0206a",
+  "telescope": "Hubble",
+  "title": "A 'wallpaper' of distant galaxies is a stunning backdrop for a runaway galaxy",
+  "width": 4360,
+  "height": 3798,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0206a.jpg",
+  "page": "https://esahubble.org/images/heic0206a/"
+ },
+ {
+  "id": "weic2617a",
+  "telescope": "Webb",
+  "title": "IRS 3 Field (NIRCam and MIRI image)",
+  "width": 4756,
+  "height": 3454,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2617a.jpg",
+  "page": "https://esawebb.org/images/weic2617a/"
+ },
+ {
+  "id": "potm2405a",
+  "telescope": "Webb",
+  "title": "Fireworks of stellar starbursts",
+  "width": 5249,
+  "height": 3093,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2405a.jpg",
+  "page": "https://esawebb.org/images/potm2405a/"
+ },
+ {
+  "id": "potw2049a",
+  "telescope": "Hubble",
+  "title": "The Stellar Forge",
+  "width": 4040,
+  "height": 3802,
+  "url": "https://cdn.esahubble.org/archives/images/large/potw2049a.jpg",
+  "page": "https://esahubble.org/images/potw2049a/"
+ },
+ {
+  "id": "heic0715a",
+  "telescope": "Hubble",
+  "title": "Extreme star cluster bursts into life in new Hubble image",
+  "width": 3885,
+  "height": 3904,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0715a.jpg",
+  "page": "https://esahubble.org/images/heic0715a/"
+ },
+ {
+  "id": "heic1516a",
+  "telescope": "Hubble",
+  "title": "Hubble image of ESO 381-12",
+  "width": 3936,
+  "height": 3849,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1516a.jpg",
+  "page": "https://esahubble.org/images/heic1516a/"
+ },
+ {
+  "id": "heic0515a",
+  "telescope": "Hubble",
+  "title": "Most detailed image of the Crab Nebula",
+  "width": 3864,
+  "height": 3864,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0515a.jpg",
+  "page": "https://esahubble.org/images/heic0515a/"
+ },
+ {
+  "id": "heic0910h",
+  "telescope": "Hubble",
+  "title": "Butterfly emerges from stellar demise in planetary nebula NGC 6302",
+  "width": 3526,
+  "height": 4110,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0910h.jpg",
+  "page": "https://esahubble.org/images/heic0910h/"
+ },
+ {
+  "id": "heic2018b",
+  "telescope": "Hubble",
+  "title": "Galaxy NGC 2525",
+  "width": 3657,
+  "height": 3920,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic2018b.jpg",
+  "page": "https://esahubble.org/images/heic2018b/"
+ },
+ {
+  "id": "weic2407a",
+  "telescope": "Webb",
+  "title": "NGC 604 (NIRCam image)",
+  "width": 4159,
+  "height": 3374,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2407a.jpg",
+  "page": "https://esawebb.org/images/weic2407a/"
+ },
+ {
+  "id": "potm2408a",
+  "telescope": "Webb",
+  "title": "Peeking into Perseus",
+  "width": 4096,
+  "height": 3350,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2408a.jpg",
+  "page": "https://esawebb.org/images/potm2408a/"
+ },
+ {
+  "id": "heic0702a",
+  "telescope": "Hubble",
+  "title": "New stars shed light on the past",
+  "width": 3749,
+  "height": 3659,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0702a.jpg",
+  "page": "https://esahubble.org/images/heic0702a/"
+ },
+ {
+  "id": "potm2601a",
+  "telescope": "Webb",
+  "title": "A celebrity cluster in the spotlight",
+  "width": 3602,
+  "height": 3620,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2601a.jpg",
+  "page": "https://esawebb.org/images/potm2601a/"
+ },
+ {
+  "id": "heic0206c",
+  "telescope": "Hubble",
+  "title": "Hubble's newest camera images ghostly star-forming pillar of gas and dust",
+  "width": 4136,
+  "height": 3102,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0206c.jpg",
+  "page": "https://esahubble.org/images/heic0206c/"
+ },
+ {
+  "id": "weic2611a",
+  "telescope": "Webb",
+  "title": "Bulge fossil fragment Terzan 5 (Webb and Hubble image)",
+  "width": 4144,
+  "height": 3031,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2611a.jpg",
+  "page": "https://esawebb.org/images/weic2611a/"
+ },
+ {
+  "id": "weic2328a",
+  "telescope": "Webb",
+  "title": "Sagittarius C (NIRCam Image)",
+  "width": 5733,
+  "height": 2169,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2328a.jpg",
+  "page": "https://esawebb.org/images/weic2328a/"
+ },
+ {
+  "id": "potw1805a",
+  "telescope": "Hubble",
+  "title": "Twins with differences",
+  "width": 4061,
+  "height": 3038,
+  "url": "https://cdn.esahubble.org/archives/images/large/potw1805a.jpg",
+  "page": "https://esahubble.org/images/potw1805a/"
+ },
+ {
+  "id": "weic2616a",
+  "telescope": "Webb",
+  "title": "Lion Nebula (NIRCam + MIRI image)",
+  "width": 3505,
+  "height": 3505,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2616a.jpg",
+  "page": "https://esawebb.org/images/weic2616a/"
+ },
+ {
+  "id": "heic0514a",
+  "telescope": "Hubble",
+  "title": "Young stars sculpt gas with powerful outflows",
+  "width": 3221,
+  "height": 3761,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0514a.jpg",
+  "page": "https://esahubble.org/images/heic0514a/"
+ },
+ {
+  "id": "heic1104a",
+  "telescope": "Hubble",
+  "title": "Flocculent spiral NGC 2841",
+  "width": 3897,
+  "height": 3044,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1104a.jpg",
+  "page": "https://esahubble.org/images/heic1104a/"
+ },
+ {
+  "id": "heic0503a",
+  "telescope": "Hubble",
+  "title": "Light continues to echo three years after stellar outburst",
+  "width": 3400,
+  "height": 3382,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0503a.jpg",
+  "page": "https://esahubble.org/images/heic0503a/"
+ },
+ {
+  "id": "heic0206b",
+  "telescope": "Hubble",
+  "title": "Hubble's newest camera takes a deep look at two merging galaxies",
+  "width": 3857,
+  "height": 2893,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic0206b.jpg",
+  "page": "https://esahubble.org/images/heic0206b/"
+ },
+ {
+  "id": "opo0511a",
+  "telescope": "Hubble",
+  "title": "Hubble spies cosmic dust bunnies",
+  "width": 3228,
+  "height": 3280,
+  "url": "https://cdn.esahubble.org/archives/images/large/opo0511a.jpg",
+  "page": "https://esahubble.org/images/opo0511a/"
+ },
+ {
+  "id": "weic2408a",
+  "telescope": "Webb",
+  "title": "NGC 5468 \u2014 Cepheid host galaxy",
+  "width": 3214,
+  "height": 3233,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2408a.jpg",
+  "page": "https://esawebb.org/images/weic2408a/"
+ },
+ {
+  "id": "potw1804a",
+  "telescope": "Hubble",
+  "title": "Standout stars",
+  "width": 3007,
+  "height": 3106,
+  "url": "https://cdn.esahubble.org/archives/images/large/potw1804a.jpg",
+  "page": "https://esahubble.org/images/potw1804a/"
+ },
+ {
+  "id": "weic2519a",
+  "telescope": "Webb",
+  "title": "Stellar jet in Sh2-284 (NIRCam image)",
+  "width": 3000,
+  "height": 2869,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2519a.jpg",
+  "page": "https://esawebb.org/images/weic2519a/"
+ },
+ {
+  "id": "heic2105a",
+  "telescope": "Hubble",
+  "title": "Hubble Celebrates its 31st anniversary with a magnificent view of AG Carinae",
+  "width": 3687,
+  "height": 2276,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic2105a.jpg",
+  "page": "https://esahubble.org/images/heic2105a/"
+ },
+ {
+  "id": "weic2422a",
+  "telescope": "Webb",
+  "title": "Digel Cloud 2S",
+  "width": 3378,
+  "height": 2474,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2422a.jpg",
+  "page": "https://esawebb.org/images/weic2422a/"
+ },
+ {
+  "id": "weic2615a",
+  "telescope": "Webb",
+  "title": "Centaurus A (MIRI image)",
+  "width": 4490,
+  "height": 1859,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2615a.jpg",
+  "page": "https://esawebb.org/images/weic2615a/"
+ },
+ {
+  "id": "potm2404a",
+  "telescope": "Webb",
+  "title": "Star-studded cluster",
+  "width": 3597,
+  "height": 2300,
+  "url": "https://cdn.esawebb.org/archives/images/large/potm2404a.jpg",
+  "page": "https://esawebb.org/images/potm2404a/"
+ },
+ {
+  "id": "weic2205a",
+  "telescope": "Webb",
+  "title": "Carina Nebula, \"Cosmic Cliffs\" (NIRCam image)",
+  "width": 14575,
+  "height": 8441,
+  "url": "https://cdn.esawebb.org/archives/images/large/weic2205a.jpg",
+  "page": "https://esawebb.org/images/weic2205a/"
+ },
+ {
+  "id": "heic1502d",
+  "telescope": "Hubble",
+  "title": "Annotated section of Hubble image of the Andromeda Galaxy",
+  "width": 6000,
+  "height": 4000,
+  "url": "https://cdn.esahubble.org/archives/images/large/heic1502d.jpg",
+  "page": "https://esahubble.org/images/heic1502d/"
+ }
+]
